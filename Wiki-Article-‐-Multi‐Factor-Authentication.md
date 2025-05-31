@@ -1,6 +1,8 @@
 # Multi-Factor Authentication
 
-With the rise of cyber threats, relying on passwords alone is no longer enough. Multi-factor authentication adds an extra layer of security by requiring a second form of verification, such as a code from an authenticator app. Some examples of these include in googles authentification. In which a person ca choose to have an extra step/layer of their authentification. When enetering a password, they will go another step, maybe it might be a SMS message, or an E-mail message regarding a code that they need to add. Once the required text has been implemented, they have now accees to the full website
+With the rise of cyber threats, relying on passwords alone is no longer enough. Multi-factor authentication adds an extra layer of security by requiring a second form of verification, such as a code from an authenticator app. 
+
+Some examples of these include in googles authentification. In which a person ca choose to have an extra step/layer of their authentification. When enetering a password, they will go another step, maybe it might be a SMS message, or an E-mail message regarding a code that they need to add. Once the required text has been implemented, they have now accees to the full website.
 
 ![image](https://github.com/user-attachments/assets/bae81c5b-abaa-4427-b80d-50ccd5e9a300)
 
